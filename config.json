@@ -1,0 +1,27 @@
+{
+    "speed_limit_mph": 25,
+    "camera_height_feet": 10,
+    "detection_zone_meters": 50,
+    "fps": 30,
+    "video_duration_seconds": 10,
+    "output_dir": "violations",
+    "license_plate_confidence": 0.7,
+    "speed_confidence": 0.8,
+    "pixels_per_meter": 20,
+    "camera_resolution": [1920, 1080],
+    "detection_zones": {
+        "entry": {"y_start": 0.3, "y_end": 0.4},
+        "middle": {"y_start": 0.45, "y_end": 0.55},
+        "exit": {"y_start": 0.6, "y_end": 0.7}
+    },
+    "violation_settings": {
+        "min_speed_for_recording": 5,
+        "speed_buffer_mph": 2,
+        "min_frames_for_speed": 5
+    },
+    "cleanup_settings": {
+        "auto_cleanup_enabled": true,
+        "days_to_keep_videos": 30,
+        "cleanup_interval_hours": 24
+    }
+}
